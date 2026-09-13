@@ -13,25 +13,19 @@ const About = () => {
       <div className="flex flex-col lgl:flex-row gap-16">
         <div className="w-full lgl:w-2/3 text-base text-textDark font-medium flex flex-col gap-4">
           <p>
-            I’m Raj Vora, a Master of Science graduate in Computer Science from the University of Florida with a strong passion for developing cutting-edge web and mobile applications.
-            My technical journey began at Mumbai University, where I earned my Bachelor of Technology in Computer Engineering.
-            Over the years, I’ve built a diverse skill set in backend development, web technologies, and cloud infrastructure.
+            Hey, I'm Raj — a software engineer who genuinely enjoys the craft of building things.
+            I grew up in Mumbai and made my way to Gainesville, Florida for my Master's in Computer Science at the University of Florida,
+            which turned out to be one of the best decisions I've made.
           </p>
           <p>
-            During my time as a Web Application Developer at Media.net, I took on key responsibilities, such as optimizing API services to significantly reduce page load times, improving data flow efficiency through well-designed pipelines, and enhancing revenue streams with advanced tracking workflows.
-            My role also involved designing intuitive dashboards and configuring scalable services using Kubernetes, Spring Boot, and other modern tools.
+            I care about writing code that's clean, systems that scale, and products that actually feel good to use.
+            But just as much, I care about the people I build with — I thrive in collaborative,
+            async teams where ideas flow openly and everyone's pulling in the same direction.
           </p>
           <p>
-            In addition to my professional experience, I’ve led impactful projects such as developing an Android application for colorblind individuals and creating a smart lock system using IoT technology.
-            I’ve also worked on innovative platforms like Beam, a Chrome extension for secure streaming account sharing, and Travnal, a social media site for travelers.
-          </p>
-          <p>
-            I’m proficient in multiple programming languages, including Python, JavaScript, and Dart, and I’m well-versed in frameworks like React, NodeJS, and Flutter.
-            My expertise extends to cloud services like AWS, containerization with Docker, and continuous integration practices, ensuring that I can contribute effectively to any development team.
-          </p>
-          <p>
-            When I’m not coding, I enjoy reading, swimming, and playing badminton.
-            I’m always looking for new challenges and am excited about the opportunity to bring my technical expertise to a forward-thinking team.
+            When I'm not coding, you'll find me in the pool, on the badminton court, or deep in a novel.
+            I'm always drawn to problems that sit at the intersection of technology and human experience,
+            and I'm excited to keep building things that make a real difference.
           </p>
           <p>Here are a few technologies I have been working with recently:</p>
           <ul className="max-w-[450px] text-sm font-titleFont grid grid-cols-2 gap-2 mt-6">

@@ -20,28 +20,28 @@ const HMN = () => {
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-textGreen mt-1"><TiArrowForward /></span>
           <span>
-            Accelerating research workflow for 5 person PhD team by speeding up data processing by 60%.
+            Built and owned <span className="text-textGreen inline">Next.js</span> dashboards to model, and visualize research data, cutting hypothesis validation time by <span className="text-textGreen inline">30%</span>
           </span>
         </li>
 
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-textGreen mt-1"><TiArrowForward /></span>
           <span>
-            Leveraging <span className="text-textGreen inline">AWS Amplify</span> for seamless data integration, built a NextJS dashboard for data analysis and modelling.
+            Automated multiple <span className="text-textGreen inline">Python</span> workflows to analyze voice data, reducing data prep and analysis time by <span className="text-textGreen inline">70%</span>.
           </span>
         </li>
 
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-textGreen mt-1"><TiArrowForward /></span>
           <span>
-            Automating data analysis using <span className="text-textGreen inline">Python and MATLAB</span> algorithms, resulting in a <span className="text-textGreen inline">30%</span> faster hypotheses validation.
+            Shipped <span className="text-textGreen inline">4 Flutter</span> cross platform apps in the field, increasing capture efficiency by <span className="text-textGreen inline">40%</span> and improving data quality.
           </span>
         </li>
 
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-textGreen mt-1"><TiArrowForward /></span>
           <span>
-            Innovated <span className="text-textGreen inline">3 Flutter</span> apps to collect neuromuscular and phonetic information, leading to <span className="text-textGreen inline">50%</span> efficient data collection.
+            Streamlined <span className="text-textGreen inline">MATLAB</span> pipelines for biomedical datasets, increasing data processing efficiency by <span className="text-textGreen inline">60%</span>.
           </span>
         </li>
 
