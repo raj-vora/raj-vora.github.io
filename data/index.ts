@@ -77,7 +77,7 @@ export const projects = [
     des: "Engineered an AI-powered news app that automatically scraped and summarized top Hacker News stories daily using NLP, reducing reading time by 80% with concise 200-word summaries.",
     img: "/cacheup.png",
     iconLists: ["/mcp.png", "/openai.svg", "/next.svg", "/flutter.svg", "/docker.svg", "/vercel.svg", "/fastapi.svg"],
-    link: "https://cacheup.tech",
+    link: "https://cacheup.rajvora.tech",
     longDes: [
       '📥 Built an AI-powered news app that summarizes top Hacker News stories daily.',
       '🧠 Leveraged NLP models to generate concise 200-word summaries entirely through AI.',

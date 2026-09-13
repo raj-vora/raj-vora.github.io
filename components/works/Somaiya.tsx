@@ -21,7 +21,7 @@ const Somaiya = () => {
           <span className="text-purple mt-1">
             <TiArrowForward />
           </span>
-          Led a team of 3 to develop an application that benefits 15% of the differently abled population.
+          Led a team of <span className="text-purple inline font-bold">3</span> to develop an application that benefits <span className="text-purple inline font-bold">15%</span> of the differently abled population.
         </li>
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1">
@@ -33,7 +33,7 @@ const Somaiya = () => {
           <span className="text-purple mt-1">
             <TiArrowForward />
           </span>
-          Deployed a Python API to analyze camera images and identify the predominant color from a dataset of 150 colors.
+          Deployed a <span className="text-purple inline font-bold">Python</span> API to analyze camera images and identify the predominant color from a dataset of <span className="text-purple inline font-bold">150</span> colors.
         </li>
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1">

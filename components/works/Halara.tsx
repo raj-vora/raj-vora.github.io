@@ -21,7 +21,7 @@ const Halara = () => {
           <span className="text-purple mt-1">
             <TiArrowForward />
           </span>
-          Enhanced app performance and user experience using Flutter and utilized MongoDB for efficient data storage.
+          Enhanced app performance and user experience using <span className="text-purple inline font-bold">Flutter</span> and utilized <span className="text-purple inline font-bold">MongoDB</span> for efficient data storage.
         </li>
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1">
@@ -33,7 +33,7 @@ const Halara = () => {
           <span className="text-purple mt-1">
             <TiArrowForward />
           </span>
-          Architected 15 server-side APIs with Node.js resulting in faster data retrieval and improved game performance.
+          Architected 15 server-side <span className="text-purple inline font-bold">REST APIs</span> with <span className="text-purple inline font-bold">Node.js</span> resulting in faster data retrieval and improved game performance.
         </li>
       </ul>
     </motion.div>
