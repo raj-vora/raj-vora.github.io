@@ -32,6 +32,13 @@ const Hero = () => {
 
         <div className="flex justify-center relative my-20 z-10">
           <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
+            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/[0.2] bg-[#10132E] px-4 py-1.5 text-sm text-white/90">
+              <span className="relative flex h-2.5 w-2.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-400" />
+              </span>
+              Open to full-time roles · Full Stack &amp; Mobile
+            </span>
             <h3 className="uppercase tracking-widest text-center text-blue-200 max-w-80">
               Hi my name is Raj Vora
             </h3>
