@@ -31,6 +31,8 @@ export const BentoGridItem = ({
   imgClassName,
   titleClassName,
   spareImg,
+  spareWrapperClassName,
+  href,
 }: {
   className?: string;
   id: number;
@@ -40,6 +42,8 @@ export const BentoGridItem = ({
   imgClassName?: string;
   titleClassName?: string;
   spareImg?: string;
+  spareWrapperClassName?: string;
+  href?: string;
 }) => {
   const leftLists = ["NextJS", "Python", "React", "MongoDB"];
   const rightLists = ["Flutter", "NodeJS", "PHP", "MySQL"];
@@ -65,6 +69,16 @@ export const BentoGridItem = ({
           "linear-gradient(90deg, rgba(4,7,29,1) 0%, rgba(12,14,35,1) 100%)",
       }}
     >
+      {/* stretched link: makes the whole card clickable when href is set */}
+      {href && (
+        <a
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${typeof title === "string" ? title : "Open project"} on GitHub`}
+          className="absolute inset-0 z-20"
+        />
+      )}
       {/* add img divs */}
       <div className={`${id === 6 && "flex justify-center"} h-full`}>
         <div className="w-full h-full absolute">
@@ -77,8 +91,10 @@ export const BentoGridItem = ({
           )}
         </div>
         <div
-          className={`absolute right-0 -bottom-5 ${id === 5 && "w-full opacity-80"
-            } `}
+          className={
+            spareWrapperClassName ??
+            `absolute right-0 -bottom-5 ${id === 5 && "w-full opacity-80"} `
+          }
         >
           {spareImg && (
             <img
