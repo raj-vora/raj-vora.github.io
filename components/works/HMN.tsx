@@ -25,35 +25,28 @@ const HMN = () => {
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1"><TiArrowForward /></span>
           <span>
-            Built and owned <span className="text-purple inline font-bold">Next.js</span> dashboards to model, and visualize research data, cutting hypothesis validation time by <span className="text-purple inline font-bold">30%</span>.
+            Architected <span className="text-purple inline font-bold">Next.js</span> dashboards to model and visualize research data, cutting hypothesis validation time by <span className="text-purple inline font-bold">30%</span>.
           </span>
         </li>
 
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1"><TiArrowForward /></span>
           <span>
-            Automated multiple <span className="text-purple inline font-bold">Python</span> workflows to analyze voice data, reducing data prep and analysis time by <span className="text-purple inline font-bold">70%</span>.
+            Engineered multiple <span className="text-purple inline font-bold">Python</span> workflows to analyze voice data, reducing data prep and analysis time by <span className="text-purple inline font-bold">70%</span>.
           </span>
         </li>
 
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1"><TiArrowForward /></span>
           <span>
-            Shipped <span className="text-purple inline font-bold">4 Flutter</span> cross platform apps in the field, increasing capture efficiency by <span className="text-purple inline font-bold">40%</span> and improving data quality.
+            Deployed <span className="text-purple inline font-bold">4 Flutter</span> cross-platform apps in the field, increasing capture efficiency by <span className="text-purple inline font-bold">40%</span> and improving data quality.
           </span>
         </li>
 
         <li className="text-base flex gap-2 text-textDark">
           <span className="text-purple mt-1"><TiArrowForward /></span>
           <span>
-            Streamlined <span className="text-purple inline font-bold">MATLAB</span> pipelines for biomedical datasets, increasing data processing efficiency by <span className="text-purple inline font-bold">60%</span>.
-          </span>
-        </li>
-
-        <li className="text-base flex gap-2 text-textDark">
-          <span className="text-purple mt-1"><TiArrowForward /></span>
-          <span>
-            Crafted user-centric, responsive mobile interfaces in <span className="text-purple inline font-bold">Figma</span>, driving a <span className="text-purple inline font-bold">60%</span> improvement in overall user experience.
+            Optimized <span className="text-purple inline font-bold">MATLAB</span> pipelines for biomedical datasets, increasing data processing efficiency by <span className="text-purple inline font-bold">60%</span>.
           </span>
         </li>
       </ul>

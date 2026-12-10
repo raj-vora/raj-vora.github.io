@@ -21,7 +21,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Redesigned <span className="text-purple inline font-bold">Redis</span> caching to reduce page load by <span className="text-purple inline font-bold">800ms</span> and limit staleness via event-driven orchestration.
+            Slashed page load by <span className="text-purple inline font-bold">800ms</span> by overhauling <span className="text-purple inline font-bold">Redis</span> caching and limiting staleness via event-driven orchestration.
           </span>
         </li>
         <li className="text-base flex gap-2 text-textDark">
@@ -29,7 +29,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Built <span className="text-purple inline font-bold">Kafka</span>-backed logging observability, lifting log availability/integrity by <span className="text-purple inline font-bold">25%</span> for faster incident diagnosis.
+            Boosted log availability/integrity by <span className="text-purple inline font-bold">25%</span> by instrumenting <span className="text-purple inline font-bold">Kafka</span>-backed log observability for faster incident diagnosis.
           </span>
         </li>
         <li className="text-base flex gap-2 text-textDark">
@@ -37,7 +37,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Overhauled <span className="text-purple inline font-bold">API proxy service</span> and optimized client–API interactions; cutting first paint and page load time by <span className="text-purple inline font-bold">50%</span>.
+            Cut first paint and page load time by <span className="text-purple inline font-bold">50%</span> by refactoring the <span className="text-purple inline font-bold">API proxy service</span> and optimizing client–API interactions.
           </span>
         </li>
         <li className="text-base flex gap-2 text-textDark">
@@ -45,7 +45,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Refined the ad pixel tracking workflow using <span className="text-purple inline font-bold">Logstash and Spring boot</span>, leading to a <span className="text-purple inline font-bold">20%</span> increase in revenue.
+            Grew ad revenue by <span className="text-purple inline font-bold">20%</span> by accelerating the pixel tracking workflow using <span className="text-purple inline font-bold">Logstash and Spring Boot</span>.
           </span>
         </li>
       </ul>
@@ -63,7 +63,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Orchestrated and optimized <span className="text-purple inline font-bold">6</span> Kubernetes clusters for <span className="text-purple inline font-bold">API and backend services</span> improving load distribution and reducing downtime by <span className="text-purple inline font-bold">20%</span>.
+            Provisioned <span className="text-purple inline font-bold">6 Kubernetes</span> clusters for APIs/backends, cutting downtime by <span className="text-purple inline font-bold">20%</span>.
           </span>
         </li>
         <li className="text-base flex gap-2 text-textDark">
@@ -71,7 +71,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Engineered <span className="text-purple inline font-bold">Spring</span> and <span className="text-purple inline font-bold">Elasticsearch</span> pipelines, boosting stream throughput by <span className="text-purple inline font-bold">30%</span> and ad ops efficiency.
+            Spearheaded <span className="text-purple inline font-bold">Spring and Elasticsearch</span> pipelines, boosting stream throughput by <span className="text-purple inline font-bold">30%</span> and ad ops efficiency.
           </span>
         </li>
         <li className="text-base flex gap-2 text-textDark">
@@ -79,7 +79,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Migrated <span className="text-purple inline font-bold">CakePHP</span> from singleton to factory pattern, trimming load time by <span className="text-purple inline font-bold">500ms</span> and increasing revenue by <span className="text-purple inline font-bold">10%</span>.
+            Modernized <span className="text-purple inline font-bold">CakePHP</span> from singleton to factory pattern, shorter load time by <span className="text-purple inline font-bold">500ms</span> and increasing revenue by <span className="text-purple inline font-bold">10%</span>.
           </span>
         </li>
         <li className="text-base flex gap-2 text-textDark">
@@ -87,15 +87,7 @@ const Medianet = () => {
             <TiArrowForward />
           </span>
           <span>
-            Maintained a hybrid web architecture integrating <span className="text-purple inline font-bold">WordPress</span> and <span className="text-purple inline font-bold">PHP</span>, across <span className="text-purple inline font-bold">700+</span> ad-driven websites.
-          </span>
-        </li>
-        <li className="text-base flex gap-2 text-textDark">
-          <span className="text-purple mt-1">
-            <TiArrowForward />
-          </span>
-          <span>
-            Coordinated system architecture development to serve <span className="text-purple inline font-bold">Laravel</span> websites utilizing multiple micro-services.
+            Administered a hybrid <span className="text-purple inline font-bold">WordPress/PHP</span> platform across <span className="text-purple inline font-bold">700+</span> ad-driven sites; coordinated microservice architecture for <span className="text-purple inline font-bold">Laravel</span> properties.
           </span>
         </li>
 
