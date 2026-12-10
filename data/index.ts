@@ -75,6 +75,34 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
+    title: "Invoice Maker",
+    des: "A browser-only invoicing app that creates, previews, and exports PDF invoices with all data stored locally in IndexedDB, no backend required. Used in production to issue 30+ invoices and migrate 500+ clients.",
+    img: "/invoice.svg",
+    iconLists: ["/ts.svg", "/next.svg", "/re.svg"],
+    link: "https://invoice.rajvora.tech",
+    longDes: [
+      '🧾 Browser-only invoicing app for creating, previewing, and exporting invoices as PDF.',
+      '💾 All data stored locally in IndexedDB via Dexie, with no backend.',
+      '📊 Client management with Excel import and export, including a reviewable import plan.',
+      '🚀 Used in production to issue 30+ invoices and migrated 500+ clients into the app.'
+    ]
+  },
+  {
+    id: 2,
+    title: "Multilingual Finance Video Pipeline",
+    des: "A config-driven pipeline that renders and publishes finance videos in 4 languages from JSON specs, with scheduled publishing to YouTube, Instagram, and Facebook.",
+    img: "/modern-investor-banner.png",
+    iconLists: ["/python.svg", "/ffmpeg.svg", "/openai.svg", "/youtube.svg", "/meta.svg", "/claude.svg", "/cron.svg"],
+    link: "https://github.com/raj-vora/social-media-video-claude",
+    longDes: [
+      '🎙️ Renders and publishes finance videos in 4 languages from JSON specs.',
+      '🧩 Shared language registry, GPU/CPU voice workers, and Whisper checks on every voice take.',
+      '📅 Scheduled publishing to YouTube, Instagram, and Facebook with retries and daily analytics pulls.',
+      '🔁 Incremental re-voicing lets price-based videos refresh daily by regenerating only changed sentences.'
+    ]
+  },
+  {
+    id: 3,
     title: "Cache Up",
     des: "Engineered an AI-powered news app that automatically scraped and summarized top Hacker News stories daily using NLP, reducing reading time by 80% with concise 200-word summaries.",
     img: "/cacheup.png",
@@ -87,52 +115,6 @@ export const projects = [
       '⚡ Designed for speed and clarity — stay updated in under a minute per story.',
       '📱 Built with a minimal UI for fast, distraction-free reading experience.',
       '🚀 Eliminated information overload while preserving the core of each tech trend.'
-    ]
-  },
-  {
-    id: 2,
-    title: "URL Shortener",
-    des: "Link or URL Shortener for long URLs.",
-    img: "/urls.png",
-    iconLists: ["/vercel.svg", "/node.svg", "/re.svg", "/knex.svg", "/neon.svg"],
-    link: "https://url.rajvora.tech",
-    longDes: [
-      'Link or URL Shortener for long URLs.',
-      'All links on this website use this project.',
-      'Used as a personal url shortener for my websites.',
-      'Also shows number of link clicks for each shortened code.'
-    ]
-  },
-  {
-    id: 3,
-    title: "MeetScribe",
-    des: "A mobile app for recording, transcribing, and managing face-to-face meetings.",
-    img: "/meetscribe.png",
-    iconLists: ["/flutter.svg", "/mcp.png", "/openai.svg", "/docker.svg", "/fastapi.svg"],
-    link: "https://github.com/raj-vora/meetscribe",
-    longDes: [
-      'User Authentication: Secure login and simple registration to manage personal meeting data.',
-      'Meeting Dashboard: View all past meetings with filtering options and integrated audio playback.',
-      'One - Tap Recording: Start / stop recordings easily; audio is saved locally and uploaded for transcription.',
-      'Real - Time Processing Status: Meetings show a “transcribing…” label until the transcript is ready.',
-      'Transcription Viewer: View full transcription text once available; optional sync with audio playback.',
-      'API Integration: Interacts with endpoints for login, fetching meetings, uploading audio, and retrieving transcripts.'
-    ]
-  },
-  {
-    id: 4,
-    title: "Travnal",
-    des: "Social Media and travellers are something that goes a long way together. So rather than travellers adjusting their content for social media. We decided to build social media tailor made for their needs",
-    img: "/travnalImg.png",
-    iconLists: ["/node.svg", "/re.svg", "/three.svg", "/mongodb.svg"],
-    link: "https://url.rajvora.tech/travnal",
-    longDes: [
-      'Create your own trips',
-      'Clean and Sweet timeline view of trips',
-      'Mark your location real time and express what you feel like',
-      'Browse across your feeds',
-      'Search for required locations and trips others have made',
-      'Follow people, get followed by others'
     ]
   },
 ];
