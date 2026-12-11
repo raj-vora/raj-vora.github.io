@@ -135,4 +135,14 @@ export const socialMedia = [
     img: "/insta.svg",
     link: "https://instagram.com/rajvora._"
   },
+  {
+    id: 4,
+    img: "/youtube.svg",
+    link: "https://www.youtube.com/@modern_investor-1"
+  },
+  {
+    id: 5,
+    img: "/facebook.svg",
+    link: "https://www.facebook.com/modern.investor"
+  },
 ];
