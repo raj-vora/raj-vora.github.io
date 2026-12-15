@@ -117,6 +117,20 @@ export const projects = [
       '🚀 Eliminated information overload while preserving the core of each tech trend.'
     ]
   },
+  {
+    id: 4,
+    title: "Document Masker",
+    des: "A browser-only tool that masks PII in PDFs and scans before they go to LLMs, swapping each value for a reversible token and restoring the real values in the AI’s reply. Nothing is uploaded.",
+    img: "/masker.svg",
+    iconLists: ["/ts.svg", "/next.svg", "/re.svg"],
+    link: "https://masking.rajvora.tech",
+    longDes: [
+      '🔒 Browser-only tool that masks SSNs, account numbers, and addresses in PDFs and scans before they go to an LLM.',
+      '🔁 Swaps each value for a reversible token, truly redacts the underlying text, and restores real values in the AI’s reply.',
+      '🔍 In-browser OCR for scanned PDFs and photos, plus drag-to-select area masking.',
+      '🛡️ A post-redaction leak check holds back the download if any sensitive text survives.'
+    ]
+  },
 ];
 
 export const socialMedia = [
