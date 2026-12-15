@@ -64,7 +64,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
                             <div className="flex items-center">
                                 {project.iconLists.map((icon, index) => (
                                     <div key={index} className="border border-white/[0.2] rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center" style={{ transform: `translateX(-${5 * index * 2}px)` }}>
-                                        <img src={icon} alt={`icon-${index}`} className="p-2" />
+                                        <Image src={icon} alt={`icon-${index}`} width={24} height={24} className="p-2" />
                                     </div>
                                 ))}
                             </div>

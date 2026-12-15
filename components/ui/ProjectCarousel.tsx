@@ -53,7 +53,7 @@ const ProjectCarousel = ({ onSlideChange, onCardClick }: ProjectCarouselProps) =
                                 <PinContainer title={item.link} href="#">
                                     <div className="relative flex items-center justify-center sm:w-[570px] w-[80vw] overflow-hidden h-[50vh]">
                                         <div className="relative w-full h-full overflow-hidden lg:rounded-3xl bg-[#13162D]">
-                                            <img src="/bg.png" alt="bgimg" />
+                                            <Image src="/bg.png" alt="bgimg" width={552} height={330} />
                                         </div>
                                         <Image
                                             src={item.img}
